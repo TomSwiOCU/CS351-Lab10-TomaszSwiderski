@@ -1,0 +1,12 @@
+<div class="card">
+
+  <!-- Pipe: uppercase transforms the text to ALL CAPS for the card label -->
+  <span class="card-label">Greeting #{{ index + 1 }}</span>
+
+  <!-- Interpolation: display the greeting text passed in via @Input() -->
+  <p class="card-text">{{ text }}</p>
+
+  <!-- Pipe: date formats the Date object into a readable string -->
+  <span class="card-date">Added: {{ addedAt | date:'medium' }}</span>
+
+</div>
